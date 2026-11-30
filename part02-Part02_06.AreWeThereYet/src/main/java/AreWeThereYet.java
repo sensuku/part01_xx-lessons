@@ -4,13 +4,22 @@ import java.util.Scanner;
 public class AreWeThereYet {
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        while(true) {
-            System.out.println("Give a number:");
-            int value = Integer.valueOf(scanner.nextLine());
-            if(value == 4) {
+        int number = 0;
+
+        while (true) {
+            number = number + 1;
+
+            if (number >= 5) {
                 break;
             }
+
+            if (number < 5) {
+                continue;
+            }
+
+            System.out.print(number + " ");
         }
+
+        System.out.print(number + " ");
     }
 }
