@@ -15,6 +15,7 @@
         <module name="Part01_12.IntegerInput" />
         <module name="Part01_13.DoubleInput" />
         <module name="Part01_33.Password" />
+        <module name="Part02_08.NumberOfNumbers" />
         <module name="Part01_08.Greeting" />
         <module name="Part01_25.CheckYourIndentation" />
         <module name="Part02_01.Squared" />
@@ -26,6 +27,7 @@
         <module name="Part02_05.CarryOn" />
         <module name="Part02_03.AbsoluteValue" />
         <module name="Part01_36.LeapYear" />
+        <module name="Part02_07.OnlyPositives" />
         <module name="Part01_26.Orwell" />
         <module name="Part01_14.BooleanInput" />
         <module name="Part01_22.AverageOfThreeNumbers" />
