@@ -61,6 +61,7 @@
         <module name="Part01_27.Ancient" />
         <module name="Part01_16.SecondsInADay" />
         <module name="Part01_20.MultiplicationFormula" />
+        <module name="Part02_24.FromParameterToOne" />
       </profile>
     </annotationProcessing>
   </component>
