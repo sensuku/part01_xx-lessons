@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="Part01_31.gradesAndPoints" />
+        <module name="Part02_33.StarSign" />
         <module name="Part01_10.Story" />
         <module name="Part01_09.Conversation" />
         <module name="Part02_29.Summation" />
