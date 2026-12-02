@@ -28,6 +28,7 @@
         <module name="Part02_19.Factorial" />
         <module name="Part02_03.AbsoluteValue" />
         <module name="Part02_27.NumberUno" />
+        <module name="Part02_31.Greatest" />
         <module name="Part02_07.OnlyPositives" />
         <module name="Part01_26.Orwell" />
         <module name="Part01_22.AverageOfThreeNumbers" />
