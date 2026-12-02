@@ -19,6 +19,7 @@
         <module name="Part01_25.CheckYourIndentation" />
         <module name="Part02_01.Squared" />
         <module name="Part01_11.VariousVariables" />
+        <module name="Part02_25.Division" />
         <module name="Part02_05.CarryOn" />
         <module name="Part02_11.NumberAndSumOfNumbers" />
         <module name="Part02_18.SumOfASequenceTheSequel" />
