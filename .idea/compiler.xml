@@ -25,6 +25,7 @@
         <module name="Part02_18.SumOfASequenceTheSequel" />
         <module name="Part02_19.Factorial" />
         <module name="Part02_03.AbsoluteValue" />
+        <module name="Part02_27.NumberUno" />
         <module name="Part02_07.OnlyPositives" />
         <module name="Part01_26.Orwell" />
         <module name="Part01_22.AverageOfThreeNumbers" />
@@ -59,6 +60,7 @@
         <module name="Part01_14.BooleanInput" />
         <module name="Part01_29.Adulthood" />
         <module name="Part02_21.InAHoleInTheGround" />
+        <module name="Part02_28.Word" />
         <module name="Part01_15.DifferentTypesOfInput" />
         <module name="Part01_27.Ancient" />
         <module name="Part01_16.SecondsInADay" />
