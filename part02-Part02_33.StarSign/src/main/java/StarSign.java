@@ -3,11 +3,11 @@ public class StarSign {
 
     public static void main(String[] args) {
 
-        
+
         //The tests are not checking the main, so you can modify it freely.
         //NB: If the tests don't seem to pass, you should try the methods here
         //in the main to make sure they print the correct shapes!
-        
+
         printStars(5);
         System.out.println("\n---");  // printing --- between the shapes
         printSquare(4);
@@ -20,17 +20,17 @@ public class StarSign {
 
     public static void printStars(int number) {
         // first part of the exercise
-        for(int i = 0; i < number; i++) {
+        for (int i = 0; i < number; i++) {
             System.out.print("*");
         }
-        System.out.println("");
+        System.out.println(" ");
     }
 
     public static void printSquare(int size) {
         // second part of the exercise
-        for(int i = 0; i < size; i++) {
+        for (int i = 0; i < size; i++) {
             System.out.println("");
-            for(int f = 0; f < size; f++) {
+            for (int f = 0; f < size; f++) {
                 System.out.print("*");
             }
         }
@@ -38,9 +38,9 @@ public class StarSign {
 
     public static void printRectangle(int width, int height) {
         // third part of the exercise
-        for(int i = 0; i < height; i++) {
+        for (int i = 0; i < height; i++) {
             System.out.println("");
-            for(int f = 0; f < width; f++) {
+            for (int f = 0; f < width; f++) {
                 System.out.print("*");
             }
         }
@@ -48,10 +48,11 @@ public class StarSign {
 
     public static void printTriangle(int size) {
         // fourth part of the exercise
-        for(int i = 1; i <= size; i++) {
+        for (int i = 1; i <= size; i++) {
             System.out.println("");
-            for(int j = 1; j <= i; j++)
+            for (int j = 1; j <= i; j++) {
                 System.out.print("*");
+            }
         }
     }
 }
