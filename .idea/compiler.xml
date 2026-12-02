@@ -12,6 +12,7 @@
         <module name="Part02_20.RepeatingBreakingAndRemembering" />
         <module name="Part02_14.Counting" />
         <module name="Part02_10.SumOfNumbers" />
+        <module name="Part02_23.FromOneToParameter" />
         <module name="Part02_12.AverageOfNumbers" />
         <module name="Part02_08.NumberOfNumbers" />
         <module name="Part02_09.NumberOfNegativeNumbers" />
