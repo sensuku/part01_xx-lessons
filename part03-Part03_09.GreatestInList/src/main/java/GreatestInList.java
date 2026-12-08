@@ -8,6 +8,8 @@ public class GreatestInList {
         Scanner scanner = new Scanner(System.in);
 
         ArrayList<Integer> list = new ArrayList<>();
+
+
         while (true) {
             int input = Integer.valueOf(scanner.nextLine());
             if (input == -1) {
@@ -16,8 +18,14 @@ public class GreatestInList {
 
             list.add(input);
         }
-        
-        System.out.println("");
+
+        int theBiggest = list.get(0);
+        for(int i = 1; i < list.size(); i++) {
+            if(theBiggest < list.get(i)) {
+                theBiggest = list.get(i);
+            }
+        }
+        System.out.println(theBiggest);
 
         // implement finding the greatest number in the list here
     }
