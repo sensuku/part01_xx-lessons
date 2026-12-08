@@ -15,6 +15,7 @@ public class Sum {
         numbers.add(5);
         numbers.add(1);
         System.out.println(sum(numbers));
+
     }
 
     public static int sum(ArrayList<Integer> numbers) {
