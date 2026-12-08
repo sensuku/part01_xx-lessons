@@ -16,9 +16,15 @@ public class IndexOf {
 
             list.add(input);
         }
-
         System.out.println("");
 
+        int valueSearch = Integer.valueOf(scanner.nextLine());
+
+        for(int i = 0; i < list.size(); i++) {
+            if(valueSearch == list.get(i)) {
+                System.out.println(valueSearch+" is at index "+i);
+            }
+        }
         // implement here finding the indices of a number
     }
 }
