@@ -86,6 +86,7 @@
         <module name="Part01_27.Ancient" />
         <module name="Part01_16.SecondsInADay" />
         <module name="Part01_20.MultiplicationFormula" />
+        <module name="Part03_17.RemoveLast" />
         <module name="Part02_24.FromParameterToOne" />
         <module name="Part02_32.Averaging" />
       </profile>
