@@ -51,6 +51,7 @@
         <module name="Part02_17.SumOfASequence" />
         <module name="Part02_13.AverageOfPositiveNumbers" />
         <module name="Part01_12.IntegerInput" />
+        <module name="Part03_01.ThirdElement" />
         <module name="Part01_13.DoubleInput" />
         <module name="Part01_33.Password" />
         <module name="Part01_08.Greeting" />
@@ -61,6 +62,7 @@
         <module name="Part01_07.MessageThreeTimes" />
         <module name="Part01_34.Same" />
         <module name="Part02_22.Reprint" />
+        <module name="Part03_02.SecondPlusThird" />
         <module name="Part01_36.LeapYear" />
         <module name="Part01_14.BooleanInput" />
         <module name="Part01_29.Adulthood" />

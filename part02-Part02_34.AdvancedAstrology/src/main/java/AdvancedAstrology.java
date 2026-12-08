@@ -3,58 +3,43 @@ public class AdvancedAstrology {
 
     public static void printStars(int number) {
         // part 1 of the exercise
-        for (int i = 0; i < number; i++) {
+        for(int i = 0; i < number; i++) {
             System.out.print("*");
         }
-        System.out.println("");
+        System.out.println();
     }
 
     public static void printSpaces(int number) {
         // part 1 of the exercise
-        for (int i = 0; i < number; i++) {
+        for(int i = 0; i < number; i++) {
             System.out.print(" ");
         }
     }
 
     public static void printTriangle(int size) {
         // part 2 of the exercise
-        for (int i = 1; i <= size; i++) {
-            printSpaces(size - i);
-            for (int j = 0; j < i; j++) {
-                System.out.print("*");
-            }
-            System.out.println("");
+        for(int i = 1; i <= size;i++) {
+            printSpaces(size-i);
+            printStars(i);
         }
     }
 
     public static void christmasTree(int height) {
         // part 3 of the exercise
-        int value = 0;
-        for (int i = 1; i <= height; i++) {
-            printSpaces(height - i);
-            if (i == 1) {
-                value = height - i;
-            }
-            for (int j = 0; j < i; j++) {
-                System.out.print("*");
-            }
-            printStars(i - 1);
-            System.out.print("");
+        for(int i = 1; i <= height; i++) {
+            printSpaces(height-i);
+            printStars(i*2-1);
         }
-        for (int i = 0; i < 2; i++) {
-            printSpaces(value - 1);
-            for (int j = 0; j < 3; j++) {
-                System.out.print("*");
-            }
-            System.out.println("");
+        for(int i = 0; i < 2;i++) {
+            printSpaces(height-2);
+            printStars(3);
         }
-
     }
 
     public static void main(String[] args) {
         // The tests are not checking the main, so you can modify it freely.
-        christmasTree(10);
+        christmasTree(5);
         System.out.println("---");
-        printTriangle(3);
+
     }
 }

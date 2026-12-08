@@ -19,40 +19,38 @@ public class StarSign {
     }
 
     public static void printStars(int number) {
-        // first part of the exercise
-        for (int i = 0; i < number; i++) {
+        for(int i = 0; i < number;i++) {
             System.out.print("*");
         }
-        System.out.println(" ");
+        System.out.println();
     }
 
     public static void printSquare(int size) {
-        // second part of the exercise
-        for (int i = 0; i < size; i++) {
-            System.out.println("");
-            for (int f = 0; f < size; f++) {
+        for(int i = 0;i < size; i++) {
+            for(int j = 0; j < size; j++) {
                 System.out.print("*");
             }
+            System.out.println();
         }
     }
 
     public static void printRectangle(int width, int height) {
         // third part of the exercise
-        for (int i = 0; i < height; i++) {
-            System.out.println("");
-            for (int f = 0; f < width; f++) {
+        for(int i = 0; i < height; i++) {
+            for(int j = 0; j < width; j++) {
                 System.out.print("*");
             }
+            System.out.println();
         }
     }
 
     public static void printTriangle(int size) {
         // fourth part of the exercise
-        for (int i = 1; i <= size; i++) {
-            System.out.println("");
-            for (int j = 1; j <= i; j++) {
+        for(int i = 0; i < size; i++) {
+            for(int j = -1; j < i ;j++) {
                 System.out.print("*");
             }
+            System.out.println();
         }
     }
 }
