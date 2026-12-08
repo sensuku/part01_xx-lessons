@@ -45,6 +45,7 @@
         <module name="Part01_28.Positivity" />
         <module name="Part02_06.AreWeThereYet" />
         <module name="Part02_16.FromWhereToWhere" />
+        <module name="Part03_12.SumOfAList" />
         <module name="Part03_04.ListSize" />
         <module name="Part02_04.ComparingNumbers" />
         <module name="Part02_02.SquareRootOfSum" />
