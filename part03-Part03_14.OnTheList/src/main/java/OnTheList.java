@@ -13,8 +13,15 @@ public class OnTheList {
             if (input.equals("")) {
                 break;
             }
-
             list.add(input);
+        }
+
+        System.out.print("Search for?");
+        String inputSearch = scanner.nextLine();
+        if(list.contains(inputSearch)) {
+            System.out.println(inputSearch+" was found!");
+        } else {
+            System.out.println(inputSearch+" was not found!");
         }
 
     }
