@@ -75,6 +75,8 @@
         <option value="$PROJECT_DIR$/part03-Part03_02.SecondPlusThird/pom.xml" />
         <option value="$PROJECT_DIR$/part03-Part03_03.IndexOutOfBoundsException/pom.xml" />
         <option value="$PROJECT_DIR$/part03-Part03_04.ListSize/pom.xml" />
+        <option value="$PROJECT_DIR$/part03-Part03_05.LastInList/pom.xml" />
+        <option value="$PROJECT_DIR$/part03-Part03_06.FirstAndLast/pom.xml" />
       </list>
     </option>
   </component>

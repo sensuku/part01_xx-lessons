@@ -30,6 +30,7 @@
         <module name="Part02_19.Factorial" />
         <module name="Part02_03.AbsoluteValue" />
         <module name="Part02_27.NumberUno" />
+        <module name="Part03_06.FirstAndLast" />
         <module name="Part02_31.Greatest" />
         <module name="Part02_34.AdvancedAstrology" />
         <module name="Part02_07.OnlyPositives" />
@@ -49,6 +50,7 @@
         <module name="Part01_30.LargerThanOrEqualTo" />
         <module name="Part01_05.Message" />
         <module name="Part01_17.SumOfTwoNumbers" />
+        <module name="Part03_05.LastInList" />
         <module name="Part01_23.SimpleCalculator" />
         <module name="Part02_17.SumOfASequence" />
         <module name="Part02_13.AverageOfPositiveNumbers" />
