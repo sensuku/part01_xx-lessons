@@ -21,10 +21,10 @@ public class IndexWasNotFound {
 
         for(int i = 0; i < array.length; i++) {
             if(searching == array[i]) {
-                System.out.println(searching+" is at index "+i);
+                System.out.println(searching+" is at index "+i+".");
                 break;
             } else if(i+1 >= array.length) {
-                System.out.println(searching+" was not found");
+                System.out.println(searching+" was not found.");
             }
         }
 
