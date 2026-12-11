@@ -13,6 +13,7 @@ public class SumOfArray {
         for(int i = 0; i < array.length; i++) {
             sumOfArray += array[i];
         }
+
         return sumOfArray;
     }
 }
