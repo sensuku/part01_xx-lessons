@@ -22,6 +22,12 @@ public class Swap {
         // Implement here
         // asking for the two indices
         // and then swapping them
+        System.out.println("Chto vi hotite pomenyat'?");
+        int indexOne = Integer.valueOf(scanner.nextLine());
+        int indexTwo = Integer.valueOf(scanner.nextLine());
+        int helper = array[indexOne];
+        array[indexOne] = array[indexTwo];
+        array[indexTwo] = helper;
 
         System.out.println("");
         index = 0;
