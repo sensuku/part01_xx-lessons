@@ -62,6 +62,7 @@
         <module name="Part01_23.SimpleCalculator" />
         <module name="Part02_17.SumOfASequence" />
         <module name="Part03_16.Sum" />
+        <module name="Part03_25.Login" />
         <module name="Part02_13.AverageOfPositiveNumbers" />
         <module name="Part03_18.Swap" />
         <module name="Part03_23.PrintThrice" />
