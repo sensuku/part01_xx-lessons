@@ -45,6 +45,7 @@
         <module name="Part03_10.IndexOf" />
         <module name="Part01_22.AverageOfThreeNumbers" />
         <module name="Part01_35.CheckingTheAge" />
+        <module name="PArt03_28.FirstWords" />
         <module name="Part01_19.AdditionFormula" />
         <module name="Part01_21.AverageOfTwoNumbers" />
         <module name="Part01_28.Positivity" />
@@ -89,6 +90,7 @@
         <module name="Part03_22.PrintInStars" />
         <module name="Part01_14.BooleanInput" />
         <module name="Part01_29.Adulthood" />
+        <module name="Part03_29.LastWords" />
         <module name="Part02_21.InAHoleInTheGround" />
         <module name="Part02_28.Word" />
         <module name="Part01_15.DifferentTypesOfInput" />
