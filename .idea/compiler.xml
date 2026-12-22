@@ -63,6 +63,7 @@
         <module name="Part03_16.Sum" />
         <module name="Part02_13.AverageOfPositiveNumbers" />
         <module name="Part03_18.Swap" />
+        <module name="Part03_23.PrintThrice" />
         <module name="Part03_19.IndexWasNotFound" />
         <module name="Part01_12.IntegerInput" />
         <module name="Part03_01.ThirdElement" />
