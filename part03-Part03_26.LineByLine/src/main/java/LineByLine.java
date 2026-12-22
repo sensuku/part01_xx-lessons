@@ -7,5 +7,16 @@ public class LineByLine {
         Scanner scanner = new Scanner(System.in);
 
 
+        while (true) {
+            String text = scanner.nextLine();
+            String[] splitText = text.split(" ");
+            if (text.equals("") || text.equals(" ")) {
+                break;
+            } else {
+                for (int i = 0; i < splitText.length; i++) {
+                    System.out.println(splitText[i]);
+                }
+            }
+        }
     }
 }
