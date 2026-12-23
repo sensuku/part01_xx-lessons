@@ -78,10 +78,12 @@
         <module name="Part03_30.AgeOfTheOldest" />
         <module name="Part02_06.AreWeThereYet" />
         <module name="Part02_16.FromWhereToWhere" />
+        <module name="Part04_02.YourFirstBankTransfer" />
         <module name="Part02_04.ComparingNumbers" />
         <module name="Part01_17.SumOfTwoNumbers" />
         <module name="Part03_05.LastInList" />
         <module name="Part01_23.SimpleCalculator" />
+        <module name="Part04_01.YourFirstAccount" />
         <module name="Part03_16.Sum" />
         <module name="Part03_18.Swap" />
         <module name="Part03_19.IndexWasNotFound" />
