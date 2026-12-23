@@ -38,6 +38,7 @@
         <module name="Part01_32.OddOrEven" />
         <module name="Part01_24.SpeedingTicket" />
         <module name="Part01_30.LargerThanOrEqualTo" />
+        <module name="Part04_04.Room" />
         <module name="Part01_05.Message" />
         <module name="Part02_17.SumOfASequence" />
         <module name="Part03_25.Login" />
